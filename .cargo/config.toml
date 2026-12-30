@@ -1,0 +1,3 @@
+[env]
+# Cases per property test. A value set in the shell takes precedence.
+PROPTEST_CASES = "10000"
